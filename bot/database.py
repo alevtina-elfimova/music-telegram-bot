@@ -18,7 +18,7 @@ def initialize_database():
             CREATE TABLE IF NOT EXISTS users (
                 user_id INTEGER PRIMARY KEY,
                 country TEXT DEFAULT 'RU',
-                results_limit INTEGER DEFAULT 10
+                results_limit INTEGER DEFAULT 5
             )
         """)
 
